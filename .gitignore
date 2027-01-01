@@ -1,0 +1,25 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+*.out
+*.dll
+*.pdb
+*.class
+
+# Build directories
+build/
+bin/
+dist/
+
+# Editor settings
+.vscode/
+
+# Sensitive files
+.env
+.env.*
+*.pem
+
+# Temporary files
+*.tmp
+*.log
